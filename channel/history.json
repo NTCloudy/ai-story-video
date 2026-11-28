@@ -182,8 +182,8 @@
   "ig_url": "https://www.instagram.com/reel/De3GZBWgdoh/",
   "views": 960,
   "likes": 32,
-  "engaged_views": 451,
-  "avg_view_pct": 66.8,
+  "engaged_views": 452,
+  "avg_view_pct": 66.9,
   "avg_view_sec": 26,
   "subs_gained": 2,
   "shares": 0
@@ -355,7 +355,7 @@
   "ig_url": "https://www.instagram.com/reel/DfLXvxhj90f/",
   "views": 1004,
   "likes": 53,
-  "engaged_views": 545,
+  "engaged_views": 546,
   "avg_view_pct": 67.3,
   "avg_view_sec": 25,
   "subs_gained": 1,
@@ -883,8 +883,8 @@
   "ig_url": "https://www.instagram.com/reel/DgJ4R0syp5N/",
   "views": 406,
   "likes": 11,
-  "engaged_views": 184,
-  "avg_view_pct": 74.5,
+  "engaged_views": 211,
+  "avg_view_pct": 73.0,
   "avg_view_sec": 32,
   "subs_gained": 0,
   "shares": 0
@@ -903,11 +903,11 @@
   "fb_url": "https://www.facebook.com/reel/3606299776203149/",
   "ig_id": "18444263638198469",
   "ig_url": "https://www.instagram.com/reel/DgLw06-PzSw/",
-  "views": 300,
+  "views": 301,
   "likes": 7,
-  "engaged_views": 114,
-  "avg_view_pct": 41.9,
-  "avg_view_sec": 15,
+  "engaged_views": 137,
+  "avg_view_pct": 83.0,
+  "avg_view_sec": 31,
   "subs_gained": 0,
   "shares": 0
  },
@@ -925,8 +925,13 @@
   "fb_url": "https://www.facebook.com/reel/947816548266351/",
   "ig_id": "18139326187792355",
   "ig_url": "https://www.instagram.com/reel/DgOVce5gLql/",
-  "views": 17,
-  "likes": 1
+  "views": 22,
+  "likes": 1,
+  "engaged_views": 5,
+  "avg_view_pct": 31.0,
+  "avg_view_sec": 12,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-11-28",
@@ -942,7 +947,22 @@
   "fb_url": "https://www.facebook.com/reel/2225296868424072/",
   "ig_id": "18038818421899275",
   "ig_url": "https://www.instagram.com/reel/DgQ4T9OpUCw/",
-  "views": 119,
+  "views": 156,
   "likes": 9
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "Why Does Your Body Only Let You Breathe Through One Nostril at a Time?",
+  "concept": "nasal cycle",
+  "series": "Human Body",
+  "title": "Why You Only Breathe Through One Nostril #shorts",
+  "duration": 36.3,
+  "video_id": "kkrNScbIVgU",
+  "privacy": "public",
+  "mode": "trend",
+  "fb_id": "1448518920782901",
+  "fb_url": "https://www.facebook.com/reel/1448518920782901/",
+  "ig_id": "18110374279976334",
+  "ig_url": "https://www.instagram.com/reel/DgTenAMglkh/"
  }
 ]
