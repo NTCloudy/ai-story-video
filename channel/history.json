@@ -182,8 +182,8 @@
   "ig_url": "https://www.instagram.com/reel/De3GZBWgdoh/",
   "views": 960,
   "likes": 32,
-  "engaged_views": 452,
-  "avg_view_pct": 66.9,
+  "engaged_views": 453,
+  "avg_view_pct": 66.8,
   "avg_view_sec": 26,
   "subs_gained": 2,
   "shares": 0
@@ -881,7 +881,7 @@
   "fb_url": "https://www.facebook.com/reel/1824093625308328/",
   "ig_id": "18125455780979009",
   "ig_url": "https://www.instagram.com/reel/DgJ4R0syp5N/",
-  "views": 406,
+  "views": 404,
   "likes": 11,
   "engaged_views": 211,
   "avg_view_pct": 73.0,
@@ -903,10 +903,10 @@
   "fb_url": "https://www.facebook.com/reel/3606299776203149/",
   "ig_id": "18444263638198469",
   "ig_url": "https://www.instagram.com/reel/DgLw06-PzSw/",
-  "views": 301,
+  "views": 302,
   "likes": 7,
-  "engaged_views": 137,
-  "avg_view_pct": 83.0,
+  "engaged_views": 140,
+  "avg_view_pct": 82.3,
   "avg_view_sec": 31,
   "subs_gained": 0,
   "shares": 0
@@ -925,11 +925,11 @@
   "fb_url": "https://www.facebook.com/reel/947816548266351/",
   "ig_id": "18139326187792355",
   "ig_url": "https://www.instagram.com/reel/DgOVce5gLql/",
-  "views": 22,
+  "views": 23,
   "likes": 1,
-  "engaged_views": 5,
-  "avg_view_pct": 31.0,
-  "avg_view_sec": 12,
+  "engaged_views": 11,
+  "avg_view_pct": 43.8,
+  "avg_view_sec": 17,
   "subs_gained": 0,
   "shares": 0
  },
@@ -947,8 +947,13 @@
   "fb_url": "https://www.facebook.com/reel/2225296868424072/",
   "ig_id": "18038818421899275",
   "ig_url": "https://www.instagram.com/reel/DgQ4T9OpUCw/",
-  "views": 156,
-  "likes": 9
+  "views": 186,
+  "likes": 9,
+  "engaged_views": 54,
+  "avg_view_pct": 69.9,
+  "avg_view_sec": 27,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-11-29",
@@ -963,6 +968,23 @@
   "fb_id": "1448518920782901",
   "fb_url": "https://www.facebook.com/reel/1448518920782901/",
   "ig_id": "18110374279976334",
-  "ig_url": "https://www.instagram.com/reel/DgTenAMglkh/"
+  "ig_url": "https://www.instagram.com/reel/DgTenAMglkh/",
+  "views": 934,
+  "likes": 12
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Why Can an Olympic High Jumper Clear the Bar While Their Center of Gravity Passes Beneath It?",
+  "concept": "fosbury flop physics",
+  "series": "Sports & Records",
+  "title": "How High Jumpers Beat Physics With The Fosbury Flop #shorts",
+  "duration": 40.0,
+  "video_id": "eTG9Z6LFk0k",
+  "privacy": "public",
+  "mode": "trend",
+  "fb_id": "1663209165528581",
+  "fb_url": "https://www.facebook.com/reel/1663209165528581/",
+  "ig_id": "18174536998421963",
+  "ig_url": "https://www.instagram.com/reel/DgWB6afT8ZC/"
  }
 ]
