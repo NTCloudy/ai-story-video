@@ -947,7 +947,7 @@
   "fb_url": "https://www.facebook.com/reel/2225296868424072/",
   "ig_id": "18038818421899275",
   "ig_url": "https://www.instagram.com/reel/DgQ4T9OpUCw/",
-  "views": 192,
+  "views": 193,
   "likes": 9,
   "engaged_views": 79,
   "avg_view_pct": 63.6,
@@ -969,7 +969,7 @@
   "fb_url": "https://www.facebook.com/reel/1448518920782901/",
   "ig_id": "18110374279976334",
   "ig_url": "https://www.instagram.com/reel/DgTenAMglkh/",
-  "views": 977,
+  "views": 978,
   "likes": 14,
   "engaged_views": 423,
   "avg_view_pct": 49.6,
@@ -991,7 +991,7 @@
   "fb_url": "https://www.facebook.com/reel/1663209165528581/",
   "ig_id": "18174536998421963",
   "ig_url": "https://www.instagram.com/reel/DgWB6afT8ZC/",
-  "views": 39,
+  "views": 57,
   "likes": 0
  },
  {
@@ -1008,7 +1008,22 @@
   "fb_url": "https://www.facebook.com/reel/1715105560184986/",
   "ig_id": "18162160255512985",
   "ig_url": "https://www.instagram.com/reel/DgYnPLFhy6G/",
-  "views": 52,
-  "likes": 4
+  "views": 151,
+  "likes": 5
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Why Is Carrying This Harmless Room-Temperature Metal Strictly Banned on Airplanes?",
+  "concept": "gallium embrittlement",
+  "series": "Chemistry & Materials",
+  "title": "Why This Harmless Metal Ruins Solid Aluminum #shorts",
+  "duration": 41.5,
+  "video_id": "sFTKwwi2D5Y",
+  "privacy": "public",
+  "mode": "trend",
+  "fb_id": "1188557026835801",
+  "fb_url": "https://www.facebook.com/reel/1188557026835801/",
+  "ig_id": "18042250403899491",
+  "ig_url": "https://www.instagram.com/reel/DgbMrG2vdZ9/"
  }
 ]
