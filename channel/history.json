@@ -883,9 +883,9 @@
   "ig_url": "https://www.instagram.com/reel/DgJ4R0syp5N/",
   "views": 405,
   "likes": 11,
-  "engaged_views": 212,
-  "avg_view_pct": 72.9,
-  "avg_view_sec": 32,
+  "engaged_views": 213,
+  "avg_view_pct": 72.6,
+  "avg_view_sec": 31,
   "subs_gained": 0,
   "shares": 0
  },
@@ -971,8 +971,8 @@
   "ig_url": "https://www.instagram.com/reel/DgTenAMglkh/",
   "views": 979,
   "likes": 14,
-  "engaged_views": 501,
-  "avg_view_pct": 46.9,
+  "engaged_views": 518,
+  "avg_view_pct": 47.6,
   "avg_view_sec": 17,
   "subs_gained": 1,
   "shares": 1
@@ -991,11 +991,11 @@
   "fb_url": "https://www.facebook.com/reel/1663209165528581/",
   "ig_id": "18174536998421963",
   "ig_url": "https://www.instagram.com/reel/DgWB6afT8ZC/",
-  "views": 59,
+  "views": 58,
   "likes": 0,
-  "engaged_views": 8,
-  "avg_view_pct": 46.2,
-  "avg_view_sec": 18,
+  "engaged_views": 18,
+  "avg_view_pct": 482.6,
+  "avg_view_sec": 193,
   "subs_gained": 0,
   "shares": 0
  },
@@ -1013,8 +1013,13 @@
   "fb_url": "https://www.facebook.com/reel/1715105560184986/",
   "ig_id": "18162160255512985",
   "ig_url": "https://www.instagram.com/reel/DgYnPLFhy6G/",
-  "views": 180,
-  "likes": 6
+  "views": 195,
+  "likes": 6,
+  "engaged_views": 35,
+  "avg_view_pct": 68.7,
+  "avg_view_sec": 24,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-12-02",
@@ -1030,7 +1035,22 @@
   "fb_url": "https://www.facebook.com/reel/1188557026835801/",
   "ig_id": "18042250403899491",
   "ig_url": "https://www.instagram.com/reel/DgbMrG2vdZ9/",
-  "views": 22,
-  "likes": 0
+  "views": 47,
+  "likes": 2
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Why Does No Nation on Earth Claim This Piece of Desert?",
+  "concept": "bir tawil terra nullius",
+  "series": "Geography & Countries",
+  "title": "The Desert Land That No Country Wants #shorts",
+  "duration": 42.6,
+  "video_id": "n2h8t_b2vGk",
+  "privacy": "public",
+  "mode": "proven",
+  "fb_id": "1645116694081659",
+  "fb_url": "https://www.facebook.com/reel/1645116694081659/",
+  "ig_id": "18100719575426996",
+  "ig_url": "https://www.instagram.com/reel/DgdxPJGONhJ/"
  }
 ]
