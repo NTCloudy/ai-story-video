@@ -117,7 +117,7 @@
   "fb_url": "https://www.facebook.com/reel/1100348112917418/",
   "ig_id": "18010348829776041",
   "ig_url": "https://www.instagram.com/reel/DeueClmCNmN/",
-  "views": 92,
+  "views": 93,
   "likes": 6,
   "engaged_views": 33,
   "avg_view_pct": 90.6,
@@ -949,9 +949,9 @@
   "ig_url": "https://www.instagram.com/reel/DgQ4T9OpUCw/",
   "views": 193,
   "likes": 9,
-  "engaged_views": 79,
-  "avg_view_pct": 63.6,
-  "avg_view_sec": 24,
+  "engaged_views": 90,
+  "avg_view_pct": 61.2,
+  "avg_view_sec": 23,
   "subs_gained": 0,
   "shares": 0
  },
@@ -969,13 +969,13 @@
   "fb_url": "https://www.facebook.com/reel/1448518920782901/",
   "ig_id": "18110374279976334",
   "ig_url": "https://www.instagram.com/reel/DgTenAMglkh/",
-  "views": 978,
+  "views": 979,
   "likes": 14,
-  "engaged_views": 423,
-  "avg_view_pct": 49.6,
-  "avg_view_sec": 18,
+  "engaged_views": 501,
+  "avg_view_pct": 46.9,
+  "avg_view_sec": 17,
   "subs_gained": 1,
-  "shares": 0
+  "shares": 1
  },
  {
   "date": "2026-11-30",
@@ -991,8 +991,13 @@
   "fb_url": "https://www.facebook.com/reel/1663209165528581/",
   "ig_id": "18174536998421963",
   "ig_url": "https://www.instagram.com/reel/DgWB6afT8ZC/",
-  "views": 57,
-  "likes": 0
+  "views": 59,
+  "likes": 0,
+  "engaged_views": 8,
+  "avg_view_pct": 46.2,
+  "avg_view_sec": 18,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-12-01",
@@ -1008,8 +1013,8 @@
   "fb_url": "https://www.facebook.com/reel/1715105560184986/",
   "ig_id": "18162160255512985",
   "ig_url": "https://www.instagram.com/reel/DgYnPLFhy6G/",
-  "views": 151,
-  "likes": 5
+  "views": 180,
+  "likes": 6
  },
  {
   "date": "2026-12-02",
@@ -1024,6 +1029,8 @@
   "fb_id": "1188557026835801",
   "fb_url": "https://www.facebook.com/reel/1188557026835801/",
   "ig_id": "18042250403899491",
-  "ig_url": "https://www.instagram.com/reel/DgbMrG2vdZ9/"
+  "ig_url": "https://www.instagram.com/reel/DgbMrG2vdZ9/",
+  "views": 22,
+  "likes": 0
  }
 ]
