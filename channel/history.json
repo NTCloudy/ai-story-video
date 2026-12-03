@@ -119,9 +119,9 @@
   "ig_url": "https://www.instagram.com/reel/DeueClmCNmN/",
   "views": 93,
   "likes": 6,
-  "engaged_views": 33,
-  "avg_view_pct": 90.6,
-  "avg_view_sec": 38,
+  "engaged_views": 34,
+  "avg_view_pct": 90.8,
+  "avg_view_sec": 39,
   "subs_gained": 0,
   "shares": 0
  },
@@ -903,7 +903,7 @@
   "fb_url": "https://www.facebook.com/reel/3606299776203149/",
   "ig_id": "18444263638198469",
   "ig_url": "https://www.instagram.com/reel/DgLw06-PzSw/",
-  "views": 302,
+  "views": 303,
   "likes": 7,
   "engaged_views": 140,
   "avg_view_pct": 82.8,
@@ -949,9 +949,9 @@
   "ig_url": "https://www.instagram.com/reel/DgQ4T9OpUCw/",
   "views": 193,
   "likes": 9,
-  "engaged_views": 90,
-  "avg_view_pct": 61.2,
-  "avg_view_sec": 23,
+  "engaged_views": 91,
+  "avg_view_pct": 61.6,
+  "avg_view_sec": 24,
   "subs_gained": 0,
   "shares": 0
  },
@@ -972,7 +972,7 @@
   "views": 979,
   "likes": 14,
   "engaged_views": 518,
-  "avg_view_pct": 47.6,
+  "avg_view_pct": 47.5,
   "avg_view_sec": 17,
   "subs_gained": 1,
   "shares": 1
@@ -993,9 +993,9 @@
   "ig_url": "https://www.instagram.com/reel/DgWB6afT8ZC/",
   "views": 58,
   "likes": 0,
-  "engaged_views": 18,
-  "avg_view_pct": 482.6,
-  "avg_view_sec": 193,
+  "engaged_views": 20,
+  "avg_view_pct": 436.2,
+  "avg_view_sec": 174,
   "subs_gained": 0,
   "shares": 0
  },
@@ -1013,11 +1013,11 @@
   "fb_url": "https://www.facebook.com/reel/1715105560184986/",
   "ig_id": "18162160255512985",
   "ig_url": "https://www.instagram.com/reel/DgYnPLFhy6G/",
-  "views": 195,
+  "views": 199,
   "likes": 6,
-  "engaged_views": 35,
-  "avg_view_pct": 68.7,
-  "avg_view_sec": 24,
+  "engaged_views": 74,
+  "avg_view_pct": 61.3,
+  "avg_view_sec": 22,
   "subs_gained": 0,
   "shares": 0
  },
@@ -1036,7 +1036,12 @@
   "ig_id": "18042250403899491",
   "ig_url": "https://www.instagram.com/reel/DgbMrG2vdZ9/",
   "views": 47,
-  "likes": 2
+  "likes": 2,
+  "engaged_views": 8,
+  "avg_view_pct": 65.7,
+  "avg_view_sec": 27,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-12-03",
@@ -1051,6 +1056,8 @@
   "fb_id": "1645116694081659",
   "fb_url": "https://www.facebook.com/reel/1645116694081659/",
   "ig_id": "18100719575426996",
-  "ig_url": "https://www.instagram.com/reel/DgdxPJGONhJ/"
+  "ig_url": "https://www.instagram.com/reel/DgdxPJGONhJ/",
+  "views": 65,
+  "likes": 0
  }
 ]
