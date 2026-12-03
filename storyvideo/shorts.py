@@ -198,15 +198,19 @@ def normalize_theme(series: str) -> str:
     return THEME_ALIASES.get(s.lower(), s)
 
 
-def proven_themes(history: list[dict], today: str = "", min_age_days: int = 2, top: int = 3) -> list[dict]:
+def proven_themes(history: list[dict], today: str = "", min_age_days: int = 2, top: int = 3,
+                  allowed: list[str] | None = None) -> list[dict]:
     """Our own best themes: average views of Shorts that are at least `min_age_days` old (newer ones have not
-    been shown to many people yet). [{theme, avg_views, count, examples}] best first."""
+    been shown to many people yet). [{theme, avg_views, count, examples}] best first.
+    `allowed`: when given, only these themes count (the channel's focus themes)."""
     from datetime import date, timedelta
     cutoff = (date.fromisoformat(today) if today else date.today()) - timedelta(days=min_age_days)
     groups: dict[str, list[dict]] = {}
     for h in history:
         theme = normalize_theme(h.get("series", ""))
         if not theme or h.get("views") is None or h.get("date", "9999") > cutoff.isoformat():
+            continue
+        if allowed and theme not in allowed:
             continue
         groups.setdefault(theme, []).append(h)
     out = []
@@ -225,9 +229,9 @@ def need_proven(history: list[dict], per_week: int = 2) -> bool:
     return per_week > 0 and sum(1 for h in history[-6:] if h.get("mode") == "proven") < per_week
 
 
-def pick_proven_theme(history: list[dict], today: str = "") -> dict | None:
+def pick_proven_theme(history: list[dict], today: str = "", allowed: list[str] | None = None) -> dict | None:
     import random
-    best = proven_themes(history, today)
+    best = proven_themes(history, today, allowed=allowed)
     yesterday = normalize_theme(history[-1].get("series", "")) if history else ""
     pool = [t for t in best if t["theme"] != yesterday] or best
     if not pool:
@@ -238,16 +242,23 @@ def pick_proven_theme(history: list[dict], today: str = "") -> dict | None:
 
 def pick_topic(history: list[dict], series: list[str] | None = None, attempts: int = 6,
                trends: list[dict] | None = None, themes: list[dict] | None = None, cooldown: int = 7,
-               proven_per_week: int = 2, today: str = "", exclude: list[dict] | None = None) -> dict:
+               proven_per_week: int = 2, today: str = "", exclude: list[dict] | None = None,
+               focus: list[str] | None = None) -> dict:
     """Pick a topic guaranteed (lexical + semantic checks) not to overlap any previous Short.
     At least `proven_per_week` of every 7 Shorts come from our own best-viewed themes ("proven").
     Otherwise with `themes` (trend mode): today's theme is the most popular trending theme not used in the last
     `cooldown` days, and the topic is proposed inside it. Without themes: 70% exploit our best series, 30% explore.
     `exclude`: topics this run already dropped ({topic, concept, series}) because they could not be researched or
-    checked. They are not proposed again, and a trend pick moves to another theme."""
+    checked. They are not proposed again, and a trend pick moves to another theme.
+    `focus`: the only themes the channel makes (`focus_themes`). Both kinds of pick stay inside the list; when
+    every hot focus theme was used in the last `cooldown` Shorts, the wait is shortened instead."""
     import random
     exclude = exclude or []
-    theme = pick_proven_theme(history, today) if need_proven(history, proven_per_week) else None
+    focus = focus or []
+    hot = [t for t in themes or [] if not focus or t["theme"] in focus]
+    if focus:
+        print(f"[Topic] 只從重點題材挑（{len(focus)} 個，其中 {len(hot)} 個目前在 YouTube 熱門榜上）")
+    theme = pick_proven_theme(history, today, focus) if need_proven(history, proven_per_week) else None
     mode = "proven" if theme else ""
     if theme:
         trend = next((t for t in themes or [] if t["theme"] == theme["theme"]), None)
@@ -255,14 +266,19 @@ def pick_topic(history: list[dict], series: list[str] | None = None, attempts: i
             theme["examples"] = theme["examples"] + trend["examples"][:4]
     else:
         dropped = {d.get("series", "") for d in exclude}
-        others = [t for t in themes or [] if t["theme"] not in dropped]
-        theme = pick_theme(others or themes, history, cooldown) if themes else None
-        mode = "trend" if theme else ("exploit" if random.random() < 0.7 else "explore")
+        others = [t for t in hot if t["theme"] not in dropped]
+        theme = pick_theme(others or hot, history, cooldown) if hot else None
+        if theme is None and hot and focus:   # all of them were used lately: shorten the wait, stay in the list
+            for days in range(cooldown - 1, -1, -1):
+                theme = pick_theme(others or hot, history, days)
+                if theme:
+                    break
+        mode = "trend" if theme else ("exploit" if focus or random.random() < 0.7 else "explore")
     print(f"[Topic] mode: {mode}" + (f" | theme: {theme['theme']} ({theme['median_views']:,} views)" if theme else ""))
     rejected: list[str] = [f"{d.get('topic', '')} (could not be verified)" for d in exclude]
     for _ in range(attempts):
         t = (_propose_in_theme(history, theme, rejected) if theme
-             else _propose_topic(history, series, rejected, trends or [], mode))
+             else _propose_topic(history, focus or series, rejected, trends or [], mode))
         if is_advice(t["topic"], t.get("concept", "")):
             print(f"[Topic] 題目是求生／安全建議，換一個：{t['topic']}")
             rejected.append(t["topic"] + " (safety advice)")
@@ -287,6 +303,20 @@ THEMES = ["Animals", "Ocean Life", "Insects & Bugs", "Pets", "Dinosaurs & Prehis
           "Technology & Inventions", "Engineering & Megastructures", "Physics & What-Ifs", "Chemistry & Materials",
           "Geography & Countries", "Money & Economics", "Sports & Records", "Language & Words",
           "Optical Illusions & Perception", "Survival & Danger"]
+
+
+def focus_list(names) -> list[str]:
+    """`focus_themes` from channel.yaml as a clean list of theme names. A name that is not in THEMES is reported
+    and left out. An empty list means the channel is not limited to some themes."""
+    if isinstance(names, str):   # "focus_themes: Space, Animals" written on one line
+        names = names.split(",")
+    names = [str(n).strip() for n in (names or []) if str(n).strip()]
+    unknown = [n for n in names if n not in THEMES]
+    if unknown:
+        print(f"::warning title=focus_themes 有不認得的題材::已略過：{', '.join(unknown)}（可用的名稱見 shorts.THEMES）")
+    return list(dict.fromkeys(n for n in names if n in THEMES))
+
+
 LABEL_SCHEMA = {"type": "ARRAY", "items": {"type": "OBJECT",
                                            "properties": {"i": {"type": "INTEGER"}, "theme": {"type": "STRING"}},
                                            "required": ["i", "theme"]}}

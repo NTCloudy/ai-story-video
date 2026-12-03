@@ -284,12 +284,13 @@ def make_short(args, cfg: dict, history: list, queue: list, today: str, out: Pat
     if own_pick:
         trends, themes = load_trends(cfg)
         use_themes = cfg.get("topic_mode", "trends") == "trends"
+        focus = shorts.focus_list(cfg.get("focus_themes")) if use_themes else []
     dropped: list[dict] = []
     for n in range(picks):
         if own_pick:
             t = shorts.pick_topic(history, cfg.get("series"), trends=trends, themes=themes if use_themes else None,
                                   proven_per_week=int(cfg.get("proven_per_week", 2)), today=today,
-                                  cooldown=int(cfg.get("theme_cooldown_days", 7)), exclude=dropped)
+                                  cooldown=int(cfg.get("theme_cooldown_days", 7)), exclude=dropped, focus=focus)
             topic, series, concept, mode = t["topic"], t["series"], t.get("concept", ""), t.get("mode", "")
         print(f"== 主題：{topic}（{series or '自訂'}）==")
         try:
