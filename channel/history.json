@@ -1035,7 +1035,7 @@
   "fb_url": "https://www.facebook.com/reel/1188557026835801/",
   "ig_id": "18042250403899491",
   "ig_url": "https://www.instagram.com/reel/DgbMrG2vdZ9/",
-  "views": 47,
+  "views": 48,
   "likes": 2,
   "engaged_views": 8,
   "avg_view_pct": 65.7,
@@ -1059,5 +1059,20 @@
   "ig_url": "https://www.instagram.com/reel/DgdxPJGONhJ/",
   "views": 65,
   "likes": 0
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Why Do the World's Tallest Skyscrapers Hang a Giant Steel Ball Inside Their Top Floors?",
+  "concept": "tuned mass damper",
+  "series": "Engineering & Megastructures",
+  "title": "Why Skyscrapers Have Giant Steel Balls #shorts",
+  "duration": 47.8,
+  "video_id": "XFg7v9yarBM",
+  "privacy": "public",
+  "mode": "trend",
+  "fb_id": "1522808703059560",
+  "fb_url": "https://www.facebook.com/reel/1522808703059560/",
+  "ig_id": "18120007213835688",
+  "ig_url": "https://www.instagram.com/reel/DggidvjKIWz/"
  }
 ]
