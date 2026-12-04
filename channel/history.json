@@ -75,7 +75,7 @@
   "fb_url": "https://www.facebook.com/reel/1480936370544525/",
   "ig_id": "18119328674066272",
   "ig_url": "https://www.instagram.com/reel/DepIoAul5Vm/",
-  "views": 1084,
+  "views": 1085,
   "likes": 28,
   "engaged_views": 620,
   "avg_view_pct": 68.6,
@@ -1015,9 +1015,9 @@
   "ig_url": "https://www.instagram.com/reel/DgYnPLFhy6G/",
   "views": 200,
   "likes": 6,
-  "engaged_views": 74,
-  "avg_view_pct": 61.3,
-  "avg_view_sec": 22,
+  "engaged_views": 86,
+  "avg_view_pct": 60.8,
+  "avg_view_sec": 21,
   "subs_gained": 0,
   "shares": 0
  },
@@ -1035,11 +1035,11 @@
   "fb_url": "https://www.facebook.com/reel/1188557026835801/",
   "ig_id": "18042250403899491",
   "ig_url": "https://www.instagram.com/reel/DgbMrG2vdZ9/",
-  "views": 48,
+  "views": 47,
   "likes": 2,
-  "engaged_views": 8,
-  "avg_view_pct": 65.7,
-  "avg_view_sec": 27,
+  "engaged_views": 21,
+  "avg_view_pct": 52.4,
+  "avg_view_sec": 22,
   "subs_gained": 0,
   "shares": 0
  },
@@ -1057,8 +1057,13 @@
   "fb_url": "https://www.facebook.com/reel/1645116694081659/",
   "ig_id": "18100719575426996",
   "ig_url": "https://www.instagram.com/reel/DgdxPJGONhJ/",
-  "views": 65,
-  "likes": 0
+  "views": 66,
+  "likes": 0,
+  "engaged_views": 33,
+  "avg_view_pct": 54.1,
+  "avg_view_sec": 23,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-12-04",
@@ -1076,5 +1081,20 @@
   "ig_url": "https://www.instagram.com/reel/DggidvjKIWz/",
   "views": 3,
   "likes": 1
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Why Do Deep Submarines Burn Special Candles Underwater to Create Breathable Air?",
+  "concept": "submarine oxygen candles",
+  "series": "Technology & Inventions",
+  "title": "Why Submarines Burn Candles to Breathe #shorts",
+  "duration": 43.7,
+  "video_id": "xzjWRcZAK6g",
+  "privacy": "public",
+  "mode": "proven",
+  "fb_id": "2869767553550681",
+  "fb_url": "https://www.facebook.com/reel/2869767553550681/",
+  "ig_id": "17884318149543185",
+  "ig_url": "https://www.instagram.com/reel/Dgi6Gxbhxh5/"
  }
 ]
