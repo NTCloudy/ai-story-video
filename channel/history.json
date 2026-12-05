@@ -1013,7 +1013,7 @@
   "fb_url": "https://www.facebook.com/reel/1715105560184986/",
   "ig_id": "18162160255512985",
   "ig_url": "https://www.instagram.com/reel/DgYnPLFhy6G/",
-  "views": 201,
+  "views": 203,
   "likes": 6,
   "engaged_views": 86,
   "avg_view_pct": 60.8,
@@ -1059,8 +1059,8 @@
   "ig_url": "https://www.instagram.com/reel/DgdxPJGONhJ/",
   "views": 66,
   "likes": 0,
-  "engaged_views": 33,
-  "avg_view_pct": 54.1,
+  "engaged_views": 34,
+  "avg_view_pct": 55.4,
   "avg_view_sec": 23,
   "subs_gained": 0,
   "shares": 0
@@ -1080,7 +1080,12 @@
   "ig_id": "18120007213835688",
   "ig_url": "https://www.instagram.com/reel/DggidvjKIWz/",
   "views": 3,
-  "likes": 1
+  "likes": 1,
+  "engaged_views": 2,
+  "avg_view_pct": 48.8,
+  "avg_view_sec": 23,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-12-05",
@@ -1096,7 +1101,22 @@
   "fb_url": "https://www.facebook.com/reel/2869767553550681/",
   "ig_id": "17884318149543185",
   "ig_url": "https://www.instagram.com/reel/Dgi6Gxbhxh5/",
-  "views": 67,
-  "likes": 5
+  "views": 130,
+  "likes": 6
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Why Did Two Nations Divide the Entire Planet Between Themselves?",
+  "concept": "treaty of tordesillas",
+  "series": "History",
+  "title": "Why Two Nations Divided the Entire World #shorts",
+  "duration": 38.7,
+  "video_id": "TqMqvBJs3uQ",
+  "privacy": "public",
+  "mode": "trend",
+  "fb_id": "1406069135930769",
+  "fb_url": "https://www.facebook.com/reel/1406069135930769/",
+  "ig_id": "18228241708338891",
+  "ig_url": "https://www.instagram.com/reel/Dglfjd8BS0I/"
  }
 ]
