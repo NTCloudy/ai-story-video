@@ -1013,11 +1013,11 @@
   "fb_url": "https://www.facebook.com/reel/1715105560184986/",
   "ig_id": "18162160255512985",
   "ig_url": "https://www.instagram.com/reel/DgYnPLFhy6G/",
-  "views": 203,
+  "views": 204,
   "likes": 6,
-  "engaged_views": 86,
-  "avg_view_pct": 60.8,
-  "avg_view_sec": 21,
+  "engaged_views": 87,
+  "avg_view_pct": 61.2,
+  "avg_view_sec": 22,
   "subs_gained": 0,
   "shares": 0
  },
@@ -1057,7 +1057,7 @@
   "fb_url": "https://www.facebook.com/reel/1645116694081659/",
   "ig_id": "18100719575426996",
   "ig_url": "https://www.instagram.com/reel/DgdxPJGONhJ/",
-  "views": 66,
+  "views": 67,
   "likes": 0,
   "engaged_views": 34,
   "avg_view_pct": 55.4,
@@ -1101,8 +1101,13 @@
   "fb_url": "https://www.facebook.com/reel/2869767553550681/",
   "ig_id": "17884318149543185",
   "ig_url": "https://www.instagram.com/reel/Dgi6Gxbhxh5/",
-  "views": 130,
-  "likes": 6
+  "views": 182,
+  "likes": 12,
+  "engaged_views": 58,
+  "avg_view_pct": 361,
+  "avg_view_sec": 158,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-12-06",
@@ -1117,6 +1122,23 @@
   "fb_id": "1406069135930769",
   "fb_url": "https://www.facebook.com/reel/1406069135930769/",
   "ig_id": "18228241708338891",
-  "ig_url": "https://www.instagram.com/reel/Dglfjd8BS0I/"
+  "ig_url": "https://www.instagram.com/reel/Dglfjd8BS0I/",
+  "views": 14,
+  "likes": 0
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Why Does This Rainforest Tree Explode Like a Shrapnel Grenade?",
+  "concept": "sandbox tree explosion",
+  "series": "Plants & Nature",
+  "title": "The Exploding Dynamite Tree of the Amazon #shorts",
+  "duration": 36.4,
+  "video_id": "nqFxTu1kRXM",
+  "privacy": "public",
+  "mode": "trend",
+  "fb_id": "1508772691137228",
+  "fb_url": "https://www.facebook.com/reel/1508772691137228/",
+  "ig_id": "17936250720422377",
+  "ig_url": "https://www.instagram.com/reel/DgoD1CuuPJD/"
  }
 ]
