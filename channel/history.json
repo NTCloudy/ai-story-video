@@ -1147,9 +1147,9 @@
   "ig_url": "https://www.instagram.com/reel/DgoD1CuuPJD/",
   "views": 36,
   "likes": 2,
-  "engaged_views": 13,
-  "avg_view_pct": 76.9,
-  "avg_view_sec": 28,
+  "engaged_views": 15,
+  "avg_view_pct": 83.2,
+  "avg_view_sec": 30,
   "subs_gained": 0,
   "shares": 0
  },
@@ -1168,7 +1168,12 @@
   "ig_id": "18121937242794704",
   "ig_url": "https://www.instagram.com/reel/DgqpQ15uuwe/",
   "views": 12,
-  "likes": 0
+  "likes": 0,
+  "engaged_views": 2,
+  "avg_view_pct": 124.2,
+  "avg_view_sec": 55,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-12-09",
@@ -1184,7 +1189,22 @@
   "fb_url": "https://www.facebook.com/reel/1156482276785892/",
   "ig_id": "17987745413902499",
   "ig_url": "https://www.instagram.com/reel/DgtOAyfoOzw/",
-  "views": 2,
+  "views": 7,
   "likes": 0
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Why Doesn't an Electric Eel Electrocute Itself Underwater?",
+  "concept": "electric eel self-insulation",
+  "series": "Animals",
+  "title": "Why Electric Eels Don't Shock Themselves #shorts",
+  "duration": 41.2,
+  "video_id": "X0-VQmlnO9g",
+  "privacy": "public",
+  "mode": "proven",
+  "fb_id": "1491116886550231",
+  "fb_url": "https://www.facebook.com/reel/1491116886550231/",
+  "ig_id": "18654084580020457",
+  "ig_url": "https://www.instagram.com/reel/Dgvx1COhyx4/"
  }
 ]
