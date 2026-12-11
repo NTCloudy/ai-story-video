@@ -1211,8 +1211,13 @@
   "fb_url": "https://www.facebook.com/reel/1491116886550231/",
   "ig_id": "18654084580020457",
   "ig_url": "https://www.instagram.com/reel/Dgvx1COhyx4/",
-  "views": 16,
-  "likes": 1
+  "views": 24,
+  "likes": 1,
+  "engaged_views": 8,
+  "avg_view_pct": 39.2,
+  "avg_view_sec": 16,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-12-11",
@@ -1227,6 +1232,23 @@
   "fb_id": "995271203328895",
   "fb_url": "https://www.facebook.com/reel/995271203328895/",
   "ig_id": "18159654181534553",
-  "ig_url": "https://www.instagram.com/reel/DgyWhI2pAEK/"
+  "ig_url": "https://www.instagram.com/reel/DgyWhI2pAEK/",
+  "views": 1,
+  "likes": 0
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Why Do Engineers Use Real Explosives to Weld Metal Together?",
+  "concept": "explosion welding",
+  "series": "Technology & Inventions",
+  "title": "Why Engineers Weld Metal With Real Explosives! #shorts",
+  "duration": 46.3,
+  "video_id": "Qcx5caGqP4g",
+  "privacy": "public",
+  "mode": "proven",
+  "fb_id": "1667799271334230",
+  "fb_url": "https://www.facebook.com/reel/1667799271334230/",
+  "ig_id": "18143895991714744",
+  "ig_url": "https://www.instagram.com/reel/Dg07lFCsFQO/"
  }
 ]
