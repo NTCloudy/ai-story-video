@@ -1213,9 +1213,9 @@
   "ig_url": "https://www.instagram.com/reel/Dgvx1COhyx4/",
   "views": 24,
   "likes": 1,
-  "engaged_views": 10,
-  "avg_view_pct": 47.6,
-  "avg_view_sec": 19,
+  "engaged_views": 13,
+  "avg_view_pct": 50.0,
+  "avg_view_sec": 21,
   "subs_gained": 0,
   "shares": 0
  },
@@ -1234,7 +1234,12 @@
   "ig_id": "18159654181534553",
   "ig_url": "https://www.instagram.com/reel/DgyWhI2pAEK/",
   "views": 1,
-  "likes": 0
+  "likes": 0,
+  "engaged_views": 0,
+  "avg_view_pct": 0,
+  "avg_view_sec": 0,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-12-12",
@@ -1266,6 +1271,23 @@
   "fb_id": "3701350530029616",
   "fb_url": "https://www.facebook.com/reel/3701350530029616/",
   "ig_id": "18122977379080019",
-  "ig_url": "https://www.instagram.com/reel/Dg3gKh4pUYr/"
+  "ig_url": "https://www.instagram.com/reel/Dg3gKh4pUYr/",
+  "views": 0,
+  "likes": 0
+ },
+ {
+  "date": "2026-12-14",
+  "topic": "Why Can a Speeding Train Pull You In Without Ever Touching You?",
+  "concept": "train slipstream suction",
+  "series": "Survival & Danger",
+  "title": "Why Trains Can Pull You In Without Touching #shorts",
+  "duration": 36.7,
+  "video_id": "BnviTw_lvu4",
+  "privacy": "public",
+  "mode": "trend",
+  "fb_id": "3007532812918269",
+  "fb_url": "https://www.facebook.com/reel/3007532812918269/",
+  "ig_id": "18152632063604150",
+  "ig_url": "https://www.instagram.com/reel/Dg6FQI4qodm/"
  }
 ]
