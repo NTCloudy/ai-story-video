@@ -1256,7 +1256,12 @@
   "ig_id": "18143895991714744",
   "ig_url": "https://www.instagram.com/reel/Dg07lFCsFQO/",
   "views": 2,
-  "likes": 0
+  "likes": 0,
+  "engaged_views": 0,
+  "avg_view_pct": 0,
+  "avg_view_sec": 0,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-12-13",
@@ -1305,6 +1310,23 @@
   "fb_id": "2060912527932620",
   "fb_url": "https://www.facebook.com/reel/2060912527932620/",
   "ig_id": "18102299843532995",
-  "ig_url": "https://www.instagram.com/reel/Dg8qkFyqh_S/"
+  "ig_url": "https://www.instagram.com/reel/Dg8qkFyqh_S/",
+  "views": 0,
+  "likes": 0
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Why Did Astronauts on the Moon See Flashes of Light With Their Eyes Closed?",
+  "concept": "cosmic ray visual phenomena",
+  "series": "Space",
+  "title": "Why Moon Astronauts Saw Light With Closed Eyes #shorts",
+  "duration": 45.1,
+  "video_id": "Eqw4hBnWoeU",
+  "privacy": "public",
+  "mode": "trend",
+  "fb_id": "2404580110289942",
+  "fb_url": "https://www.facebook.com/reel/2404580110289942/",
+  "ig_id": "18350237797279696",
+  "ig_url": "https://www.instagram.com/reel/Dg_Pf6Cs7zc/"
  }
 ]
