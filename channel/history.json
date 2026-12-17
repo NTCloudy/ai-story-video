@@ -181,7 +181,7 @@
   "ig_id": "17905493355355212",
   "ig_url": "https://www.instagram.com/reel/De3GZBWgdoh/",
   "views": 960,
-  "likes": 32,
+  "likes": 31,
   "engaged_views": 453,
   "avg_view_pct": 66.8,
   "avg_view_sec": 26,
@@ -355,8 +355,8 @@
   "ig_url": "https://www.instagram.com/reel/DfLXvxhj90f/",
   "views": 1006,
   "likes": 53,
-  "engaged_views": 547,
-  "avg_view_pct": 67.3,
+  "engaged_views": 548,
+  "avg_view_pct": 67.2,
   "avg_view_sec": 25,
   "subs_gained": 1,
   "shares": 0
@@ -1311,8 +1311,13 @@
   "fb_url": "https://www.facebook.com/reel/2060912527932620/",
   "ig_id": "18102299843532995",
   "ig_url": "https://www.instagram.com/reel/Dg8qkFyqh_S/",
-  "views": 3,
-  "likes": 1
+  "views": 4,
+  "likes": 1,
+  "engaged_views": 2,
+  "avg_view_pct": 55.0,
+  "avg_view_sec": 24,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-12-16",
@@ -1329,7 +1334,12 @@
   "ig_id": "18350237797279696",
   "ig_url": "https://www.instagram.com/reel/Dg_Pf6Cs7zc/",
   "views": 6,
-  "likes": 0
+  "likes": 0,
+  "engaged_views": 2,
+  "avg_view_pct": 111.2,
+  "avg_view_sec": 51,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-12-17",
@@ -1344,6 +1354,23 @@
   "fb_id": "1715044490251972",
   "fb_url": "https://www.facebook.com/reel/1715044490251972/",
   "ig_id": "18122783221796958",
-  "ig_url": "https://www.instagram.com/reel/DhBzgIwPze4/"
+  "ig_url": "https://www.instagram.com/reel/DhBzgIwPze4/",
+  "views": 4,
+  "likes": 0
+ },
+ {
+  "date": "2026-12-18",
+  "topic": "Why Can Liquid Helium Defy Gravity and Crawl Up Walls?",
+  "concept": "superfluid rollin film",
+  "series": "Physics & What-Ifs",
+  "title": "Why Liquid Helium Crawls Up Walls #shorts",
+  "duration": 37.0,
+  "video_id": "kH6U_P7sT94",
+  "privacy": "public",
+  "mode": "trend",
+  "fb_id": "3213672518834722",
+  "fb_url": "https://www.facebook.com/reel/3213672518834722/",
+  "ig_id": "18123845348071683",
+  "ig_url": "https://www.instagram.com/reel/DhEYiwhJsE9/"
  }
 ]
