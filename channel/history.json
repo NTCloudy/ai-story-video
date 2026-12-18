@@ -1233,7 +1233,7 @@
   "fb_url": "https://www.facebook.com/reel/995271203328895/",
   "ig_id": "18159654181534553",
   "ig_url": "https://www.instagram.com/reel/DgyWhI2pAEK/",
-  "views": 1,
+  "views": 3,
   "likes": 0,
   "engaged_views": 0,
   "avg_view_pct": 0,
@@ -1294,7 +1294,7 @@
   "fb_url": "https://www.facebook.com/reel/3007532812918269/",
   "ig_id": "18152632063604150",
   "ig_url": "https://www.instagram.com/reel/Dg6FQI4qodm/",
-  "views": 0,
+  "views": 1,
   "likes": 0
  },
  {
@@ -1335,9 +1335,9 @@
   "ig_url": "https://www.instagram.com/reel/Dg_Pf6Cs7zc/",
   "views": 6,
   "likes": 0,
-  "engaged_views": 2,
-  "avg_view_pct": 111.2,
-  "avg_view_sec": 51,
+  "engaged_views": 3,
+  "avg_view_pct": 79.9,
+  "avg_view_sec": 36,
   "subs_gained": 0,
   "shares": 0
  },
@@ -1356,7 +1356,12 @@
   "ig_id": "18122783221796958",
   "ig_url": "https://www.instagram.com/reel/DhBzgIwPze4/",
   "views": 4,
-  "likes": 0
+  "likes": 0,
+  "engaged_views": 1,
+  "avg_view_pct": 105.3,
+  "avg_view_sec": 45,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-12-18",
@@ -1371,6 +1376,23 @@
   "fb_id": "3213672518834722",
   "fb_url": "https://www.facebook.com/reel/3213672518834722/",
   "ig_id": "18123845348071683",
-  "ig_url": "https://www.instagram.com/reel/DhEYiwhJsE9/"
+  "ig_url": "https://www.instagram.com/reel/DhEYiwhJsE9/",
+  "views": 0,
+  "likes": 0
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Why Would You See the Back of Your Own Head Standing Near a Black Hole?",
+  "concept": "black hole photon sphere",
+  "series": "Space",
+  "title": "Can You See the Back of Your Head Near a Black Hole? #shorts",
+  "duration": 39.8,
+  "video_id": "ffaifn6Ihmw",
+  "privacy": "public",
+  "mode": "proven",
+  "fb_id": "2145217269690872",
+  "fb_url": "https://www.facebook.com/reel/2145217269690872/",
+  "ig_id": "18112905773118672",
+  "ig_url": "https://www.instagram.com/reel/DhG9VfQIdkP/"
  }
 ]
