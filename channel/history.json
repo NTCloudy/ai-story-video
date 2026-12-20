@@ -1294,8 +1294,13 @@
   "fb_url": "https://www.facebook.com/reel/3007532812918269/",
   "ig_id": "18152632063604150",
   "ig_url": "https://www.instagram.com/reel/Dg6FQI4qodm/",
-  "views": 1,
-  "likes": 0
+  "views": 2,
+  "likes": 0,
+  "engaged_views": 0,
+  "avg_view_pct": 0,
+  "avg_view_sec": 0,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-12-15",
@@ -1410,6 +1415,23 @@
   "fb_id": "1175506538513782",
   "fb_url": "https://www.facebook.com/reel/1175506538513782/",
   "ig_id": "18108647717024287",
-  "ig_url": "https://www.instagram.com/reel/DhJhn5dNHgH/"
+  "ig_url": "https://www.instagram.com/reel/DhJhn5dNHgH/",
+  "views": 0,
+  "likes": 0
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Why Does Every Massive Cargo Ship Have a Giant Bulge Under Its Nose?",
+  "concept": "bulbous bow",
+  "series": "Engineering & Megastructures",
+  "title": "Why Cargo Ships Have a Giant Underwater Bulge #shorts",
+  "duration": 34.9,
+  "video_id": "6lzieUe4tcw",
+  "privacy": "public",
+  "mode": "trend",
+  "fb_id": "1150027270995270",
+  "fb_url": "https://www.facebook.com/reel/1150027270995270/",
+  "ig_id": "18117810809178218",
+  "ig_url": "https://www.instagram.com/reel/DhMGqTpASsZ/"
  }
 ]
