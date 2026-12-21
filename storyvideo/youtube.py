@@ -138,6 +138,39 @@ def video_stats(ids: list[str]) -> dict[str, dict]:
     return out
 
 
+def video_details(ids: list[str]) -> tuple[list[dict], str]:
+    """Snippet, status and content details of our own videos, 50 ids per request. The API takes no more in one
+    request: asked for 51 on 12/05, it returned no video. Returns (videos, error); `error` is the API's message
+    when a request failed, and the videos of the other requests are still returned."""
+    auth = {"Authorization": f"Bearer {access_token()}"}
+    items, error = [], ""
+    for i in range(0, len(ids), 50):
+        r = requests.get(f"{API}/videos", headers=auth, timeout=30, params={
+            "part": "snippet,status,processingDetails,contentDetails", "id": ",".join(ids[i:i + 50])})
+        try:
+            d = r.json()
+        except ValueError:
+            d = {}
+        if r.status_code != 200 or "error" in d:
+            message = (d.get("error") or {}).get("message", "") if isinstance(d.get("error"), dict) else ""
+            error = error or f"HTTP {r.status_code} {' '.join(str(message).split())[:200]}".strip()
+            continue
+        items += d.get("items", [])
+    return items, error
+
+
+def video_line(v: dict) -> str:
+    """One line per video for the daily check: privacy, upload status, rejection reason, title, age rating,
+    region restriction."""
+    st, cd = v.get("status", {}), v.get("contentDetails", {})
+    return " ".join(str(x) for x in (
+        "VIDEO", v["id"], v["snippet"]["channelId"], st.get("privacyStatus"), st.get("uploadStatus"),
+        st.get("rejectionReason", ""), v["snippet"]["title"],
+        "| kids:", st.get("madeForKids"), "| rating:", json.dumps(cd.get("contentRating", {})),
+        "| region:", json.dumps(cd.get("regionRestriction", {})),
+        "| synthetic:", st.get("containsSyntheticMedia"), "| dur:", cd.get("duration")))
+
+
 ANALYTICS = "https://youtubeanalytics.googleapis.com/v2/reports"
 ANALYTICS_METRICS = ["views", "engagedViews", "averageViewPercentage", "averageViewDuration", "likes", "shares",
                      "subscribersGained"]
@@ -254,6 +287,7 @@ def main(argv=None) -> int:
     a.add_argument("--client-secret", required=True)
     sub.add_parser("whoami")
     sub.add_parser("check", help="verify auth + upload permission without uploading anything")
+    sub.add_parser("videos", help="status and restrictions of every video in channel/history.json")
     sub.add_parser("branding", help="apply channel/branding.json (banner, description, keywords, watermark)")
     pub = sub.add_parser("publish", help="set a video's privacy (public/unlisted/private)")
     pub.add_argument("video_id")
@@ -269,6 +303,14 @@ def main(argv=None) -> int:
         apply_branding(Path(cfg["banner"]) if cfg.get("banner") else None,
                        Path(cfg["watermark"]) if cfg.get("watermark") else None,
                        cfg["description"], cfg["keywords"], cfg.get("country", "TW"), cfg.get("language", "en"))
+    elif args.cmd == "videos":
+        history = json.loads(Path("channel/history.json").read_text(encoding="utf-8"))
+        ids = [h["video_id"] for h in history if h.get("video_id")]
+        items, error = video_details(ids)
+        for v in items:
+            print(video_line(v))
+        print(f"FOUND {len(items)} of {len(ids)}" + (f" | YouTube API error: {error}" if error else ""))
+        return 1 if error else 0
     elif args.cmd == "check":
         info = channel_info()
         print(f"頻道：{info.get('snippet', {}).get('title')}（{info.get('id')}）")
