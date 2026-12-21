@@ -43,14 +43,44 @@ async def _tts(text: str, voice: str, rate: str, mp3: Path, lang: str = "zh"):
     return cues, words
 
 
-def _attach_punct(text: str, words: list[tuple[float, float, str]]) -> list[tuple[float, float, str]]:
-    """Edge word boundaries drop punctuation; re-attach it from the source text so captions break naturally."""
-    toks, out, k = text.split(), [], 0
+_JOINED = re.compile(r"(?<=\w)([\u2014\u2013])(?=\w)")   # "land—habitable": one piece of text, two spoken words
+
+
+def _spoken_len(word: str) -> int:
+    """Rough time a word takes to say, in letters: a digit is read as a word of about four ("1899", "179")."""
+    return sum(4 if c.isdigit() else 1 for c in word) + 1
+
+
+def _split_boundaries(words: list[tuple[float, float, str]]) -> list[tuple[float, float, str]]:
+    """Edge sometimes returns one boundary for a number and the word next to it ("In 1899", "179 degrees").
+    Make it one entry per word; the words share the time of the boundary by their spoken length."""
+    out = []
     for s, e, w in words:
-        while k < len(toks) and w.lower().strip(".,!?;:\"'") not in toks[k].lower():
-            k += 1
-        out.append((s, e, toks[k] if k < len(toks) else w))
-        k += 1
+        parts = w.split()
+        if len(parts) < 2:
+            out.append((s, e, w))
+            continue
+        total, t = sum(_spoken_len(p) for p in parts), s
+        for p in parts:
+            d = (e - s) * _spoken_len(p) / total
+            out.append((t, t + d, p))
+            t += d
+    return out
+
+
+def _attach_punct(text: str, words: list[tuple[float, float, str]]) -> list[tuple[float, float, str]]:
+    """Edge word boundaries drop punctuation; re-attach it from the source text so captions break naturally.
+    Every spoken word gets its own entry: a dash between two words also separates them."""
+    toks, out, k = _JOINED.sub(r"\1 ", text).split(), [], 0
+    for s, e, w in _split_boundaries(words):
+        key, j = w.lower().strip(".,!?;:\"'"), k
+        while j < len(toks) and key not in toks[j].lower():
+            j += 1
+        if j < len(toks):
+            out.append((s, e, toks[j]))
+            k = j + 1
+        else:   # not in the text: keep the spoken word, and keep the place so later words still get punctuation
+            out.append((s, e, w))
     return out
 
 

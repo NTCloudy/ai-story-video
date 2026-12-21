@@ -125,10 +125,11 @@ def sentences(text: str) -> list[str]:
 EN_MAX_WORDS = 3
 EN_MAX_CHARS = 15
 _EN_STRIP = re.compile(r"[^\w'%$&+\-./:]+", re.UNICODE)
+_EN_APOSTROPHE = re.compile(r"(?<=\w)\u2019(?=\w)")  # the typographic apostrophe inside a word: doesn’t
 
 
 def _en_clean(w: str) -> str:
-    return _EN_STRIP.sub("", w).strip(".,:;!?-")
+    return _EN_STRIP.sub("", _EN_APOSTROPHE.sub("'", w)).strip(".,:;!?-")
 
 
 def build_cues_en(words: list[tuple[float, float, str]]) -> list[tuple[float, float, str]]:

@@ -1,7 +1,7 @@
 import unittest
 
 from storyvideo.render import layout_cues
-from storyvideo.subtitles import MAX_LINE, build_cues, clean, split_lines
+from storyvideo.subtitles import MAX_LINE, build_cues, build_cues_en, clean, split_lines
 
 SAMPLES = [
     "可是，每當唧唧看到眼前有點高的木頭，他大腦裡那隻叫小膽小的紫色心情怪獸就會跳出來。",
@@ -41,6 +41,32 @@ class SubtitleTest(unittest.TestCase):
         cues = layout_cues(groups)
         for a, b in zip(cues, cues[1:]):
             self.assertLessEqual(a[1], b[0])
+
+
+def timed(words: list[str], step: float = 0.4) -> list[tuple[float, float, str]]:
+    """Give each spoken word a slot of `step` seconds with a short gap after it, like Edge does."""
+    return [(round(i * step, 3), round(i * step + step - 0.05, 3), w) for i, w in enumerate(words)]
+
+
+class EnglishApostropheTest(unittest.TestCase):
+    """The writer sometimes uses the typographic apostrophe. The captions of 2026-11-27 had "EARTHS CORE" and
+    those of 2026-12-10 started with "WHY DOESNT AN"."""
+
+    def captions(self, words: list[str]) -> list[str]:
+        return [text for _, _, text in build_cues_en(timed(words))]
+
+    def test_contraction_keeps_its_apostrophe(self):
+        self.assertEqual(self.captions(["Why", "doesn\u2019t", "an"]), ["WHY DOESN'T AN"])
+
+    def test_possessive_keeps_its_apostrophe(self):
+        self.assertEqual(self.captions(["Earth\u2019s", "core."]), ["EARTH'S CORE"])
+
+    def test_plain_apostrophe_is_unchanged(self):
+        self.assertEqual(self.captions(["NASA's", "Compton"]), ["NASA'S COMPTON"])
+
+    def test_quotation_marks_are_still_removed(self):
+        self.assertEqual(self.captions(["a", "\u2018flop\u2019", "jump"]), ["A FLOP JUMP"])
+        self.assertEqual(self.captions(["the", "dogs\u2019", "toys"]), ["THE DOGS TOYS"])
 
 
 if __name__ == "__main__":
