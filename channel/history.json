@@ -180,7 +180,7 @@
   "fb_url": "https://www.facebook.com/reel/1641234247465371/",
   "ig_id": "17905493355355212",
   "ig_url": "https://www.instagram.com/reel/De3GZBWgdoh/",
-  "views": 960,
+  "views": 961,
   "likes": 31,
   "engaged_views": 453,
   "avg_view_pct": 66.8,
@@ -1296,9 +1296,9 @@
   "ig_url": "https://www.instagram.com/reel/Dg6FQI4qodm/",
   "views": 2,
   "likes": 0,
-  "engaged_views": 0,
-  "avg_view_pct": 0,
-  "avg_view_sec": 0,
+  "engaged_views": 1,
+  "avg_view_pct": 31.7,
+  "avg_view_sec": 11,
   "subs_gained": 0,
   "shares": 0
  },
@@ -1449,6 +1449,23 @@
   "fb_id": "1861797771526357",
   "fb_url": "https://www.facebook.com/reel/1861797771526357/",
   "ig_id": "18100013648176271",
-  "ig_url": "https://www.instagram.com/reel/DhOrfAGixBo/"
+  "ig_url": "https://www.instagram.com/reel/DhOrfAGixBo/",
+  "views": 0,
+  "likes": 0
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Why Do Deep Divers Experience a Bizarre Euphoria That Makes Them Offer Their Air to Fish?",
+  "concept": "nitrogen narcosis",
+  "series": "Survival & Danger",
+  "title": "The Strange Intoxication of Deep Diving #shorts",
+  "duration": 43.2,
+  "video_id": "TriJ4cRw_us",
+  "privacy": "public",
+  "mode": "trend",
+  "fb_id": "1245498731149351",
+  "fb_url": "https://www.facebook.com/reel/1245498731149351/",
+  "ig_id": "18457851055134155",
+  "ig_url": "https://www.instagram.com/reel/DhRSUNkJdJq/"
  }
 ]
