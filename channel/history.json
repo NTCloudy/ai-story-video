@@ -1451,7 +1451,12 @@
   "ig_id": "18100013648176271",
   "ig_url": "https://www.instagram.com/reel/DhOrfAGixBo/",
   "views": 1,
-  "likes": 0
+  "likes": 0,
+  "engaged_views": 0,
+  "avg_view_pct": 0,
+  "avg_view_sec": 0,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2026-12-23",
@@ -1491,5 +1496,20 @@
   "likes": 0,
   "ig_id": "18201009676399071",
   "ig_url": "https://www.instagram.com/reel/DhiKpoTh8ip/"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Why Does This Tiny Bird Spend Its Entire Life Vomiting Acid to Build Its Home?",
+  "concept": "swiftlet nest building",
+  "series": "Animals",
+  "title": "Why This Bird Builds Nests Out of Pure Spit! #shorts",
+  "duration": 37.4,
+  "video_id": "dda6V5TjLS0",
+  "privacy": "public",
+  "mode": "trend",
+  "fb_id": "1538664781779044",
+  "fb_url": "https://www.facebook.com/reel/1538664781779044/",
+  "ig_id": "18449213701194968",
+  "ig_url": "https://www.instagram.com/reel/DhjSZHRhimI/"
  }
 ]
