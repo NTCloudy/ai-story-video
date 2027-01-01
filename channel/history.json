@@ -1492,7 +1492,7 @@
   "mode": "proven",
   "fb_id": "1188751906937249",
   "fb_url": "https://www.facebook.com/reel/1188751906937249/",
-  "views": 0,
+  "views": 1,
   "likes": 0,
   "ig_id": "18201009676399071",
   "ig_url": "https://www.instagram.com/reel/DhiKpoTh8ip/"
@@ -1511,7 +1511,7 @@
   "fb_url": "https://www.facebook.com/reel/1538664781779044/",
   "ig_id": "18449213701194968",
   "ig_url": "https://www.instagram.com/reel/DhjSZHRhimI/",
-  "views": 0,
+  "views": 1,
   "likes": 0
  },
  {
@@ -1528,8 +1528,13 @@
   "fb_url": "https://www.facebook.com/reel/1222826790169643/",
   "ig_id": "18124049416996348",
   "ig_url": "https://www.instagram.com/reel/Dhl3SSENrUR/",
-  "views": 1,
-  "likes": 0
+  "views": 2,
+  "likes": 0,
+  "engaged_views": 1,
+  "avg_view_pct": 98.7,
+  "avg_view_sec": 41,
+  "subs_gained": 0,
+  "shares": 0
  },
  {
   "date": "2027-01-01",
@@ -1544,6 +1549,23 @@
   "fb_id": "1206443178588426",
   "fb_url": "https://www.facebook.com/reel/1206443178588426/",
   "ig_id": "17923142571258705",
-  "ig_url": "https://www.instagram.com/reel/Dhoax8vB2Yj/"
+  "ig_url": "https://www.instagram.com/reel/Dhoax8vB2Yj/",
+  "views": 1,
+  "likes": 0
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Why Does an Underwater Icicle Freeze Everything Solid on the Ocean Floor?",
+  "concept": "brinicle formation",
+  "series": "Ocean Life",
+  "title": "How Does an Icicle Freeze the Ocean Floor? #shorts",
+  "duration": 36.3,
+  "video_id": "iZQjsHyKZqs",
+  "privacy": "public",
+  "mode": "trend",
+  "fb_id": "1873511717312810",
+  "fb_url": "https://www.facebook.com/reel/1873511717312810/",
+  "ig_id": "18037156130686407",
+  "ig_url": "https://www.instagram.com/reel/DhrAhK0BxTC/"
  }
 ]
