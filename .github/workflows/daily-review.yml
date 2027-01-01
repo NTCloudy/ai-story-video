@@ -1,0 +1,68 @@
+name: Daily Review
+
+# Daily 09:30 Asia/Taipei (01:30 UTC) cloud monitoring & performance review.
+# Runs entirely on GitHub Actions (independent of local computer power state).
+on:
+  schedule:
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  actions: read
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安裝輕量相依（Meta 授權檢查用）
+        run: pip install -q requests
+
+      - name: 收集 Actions 執行紀錄與未關閉 Issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run list --limit 30 --json databaseId,workflowName,status,conclusion,createdAt > /tmp/runs.json
+          gh issue list --state open --limit 30 --json number,title,labels,url > /tmp/issues.json
+
+      - name: 產生每日巡檢與成效檢討報告
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          python -m storyvideo.daily_report \
+            --runs-json /tmp/runs.json \
+            --issues-json /tmp/issues.json \
+            --check-meta \
+            --out /tmp/daily_review.md \
+            --severity-out /tmp/severity.txt
+          cat /tmp/daily_review.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 更新每日巡檢總表 Issue（保留每日留言並寄信通知）
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SEV=$(cat /tmp/severity.txt)
+          BASE_TITLE="📊 AI Story 每日巡檢與檢討"
+          TITLE="$BASE_TITLE"
+          [ "$SEV" = "error" ] && TITLE="⚠️ $BASE_TITLE"
+
+          gh label create "daily-review" --color "0E8A16" --description "Daily automated AI Story health & review" --force || true
+          NUM=$(gh issue list --state open --label "daily-review" --limit 1 --json number --jq '.[0].number // empty')
+
+          if [ -n "$NUM" ]; then
+            gh issue edit "$NUM" --title "$TITLE" --body-file /tmp/daily_review.md
+            gh issue comment "$NUM" --body-file /tmp/daily_review.md
+          else
+            gh issue create --title "$TITLE" --label "daily-review" --body-file /tmp/daily_review.md
+          fi
